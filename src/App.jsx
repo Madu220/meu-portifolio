@@ -288,9 +288,7 @@ export default function App() {
             </span>
 
             <h2>
-              Muito prazer,
-              <br />
-              sou eu!
+              Muito prazer
             </h2>
 
             <p>
